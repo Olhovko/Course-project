@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@font-face {
+    font-family: "outfitFont";
+    src: url("./assets/fonts/outfitFont.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "ralewayFont";
+    src: url("./assets/fonts/ralewayFont.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "ralewayFont", sans-serif;
+}
+
+body,
+p,
+span,
+li,
+a,
+th,
+td {
+    font-family: "outfitFont", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff5f0;
+}
+
+a:hover {
+    color: #eaa580;
+}
+
+.custom-arrow {
+    z-index: 10;
+}
+
+.next-arrow {
+    right: -50px;
+}
+
+.prev-arrow {
+    left: -50px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+    display: none;
+}
+
+.slick-prev,
+.slick-next {
+    width: auto;
+    height: auto;
+    background: transparent;
+}
