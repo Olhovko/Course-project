@@ -1,6 +1,6 @@
 export const SpecialFeatures = () => {
     return (
-        <div className="flex flex-col justify-center items-center mb-[150px]">
+        <div id="special-features" className="flex flex-col justify-center items-center mb-[150px]">
             <div className="flex flex-col justify-center items-center mb-[80px]">
                 <p className="text-[16px] font-medium px-[14px] py-[8px] border-2 rounded-md mb-[14px] bg-white">
                     Our Features

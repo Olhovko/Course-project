@@ -7,7 +7,7 @@ import cors from 'cors';
 dotenv.config();
 
 const app: express.Application = express();
-const PORT: number = 5173;
+const PORT: number = 3000;
 
 app.use(cors());
 app.use(bodyParser.json());
@@ -95,6 +95,8 @@ app.use((err: Error, req: Request, res: Response, next: NextFunction) => {
     console.error('Server error:', err);
     res.status(500).json({ error: 'Internal server error', details: err.message });
 });
+
+app.get("/", (req, res) => { res.status(200).json("Hello world") })
 
 app.listen(PORT, () => {
     console.log(`Server is running on port ${PORT}`);

@@ -35,7 +35,7 @@ export const NavigateSection = () => {
                     </span>
 
                     <Link
-                        to="/aboutUs"
+                        to="/aboutUs#welcome-section-about-us"
                         className="flex justify-center items-center border-2 rounded-md shadow-[4px_4px_1px_black] w-[500px] py-[18px] bg-[#FFDECC] hover:scale-105 transition-transform text-[16px] font-medium"
                     >
                         Learn More
@@ -64,7 +64,7 @@ export const NavigateSection = () => {
                     </span>
 
                     <Link
-                        to="/academics"
+                        to="/academics#welcome-section-academics"
                         className="flex justify-center items-center border-2 rounded-md shadow-[4px_4px_1px_black] w-[500px] py-[18px] bg-[#FFDECC] hover:scale-105 transition-transform text-[16px] font-medium"
                     >
                         Learn More
@@ -93,7 +93,7 @@ export const NavigateSection = () => {
                     </span>
 
                     <Link
-                        to="/studentLife"
+                        to="/studentLife#welcome-section-student-life"
                         className="flex justify-center items-center border-2 rounded-md shadow-[4px_4px_1px_black] w-[500px] py-[18px] bg-[#FFDECC] hover:scale-105 transition-transform text-[16px] font-medium"
                     >
                         Learn More
@@ -121,7 +121,7 @@ export const NavigateSection = () => {
                     </span>
 
                     <Link
-                        to="/admissions"
+                        to="/admissions#welcome-section-admissions"
                         className="flex justify-center items-center border-2 rounded-md shadow-[4px_4px_1px_black] w-[500px] py-[18px] bg-[#FFDECC] hover:scale-105 transition-transform text-[16px] font-medium"
                     >
                         Learn More

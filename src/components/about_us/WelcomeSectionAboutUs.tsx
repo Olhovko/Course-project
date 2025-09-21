@@ -1,6 +1,6 @@
 export const WelcomeSectionAboutUs = () => {
     return (
-        <div className="flex justify-center items-center mt-[40px]">
+        <div id="welcome-section-about-us" className="flex justify-center items-center mt-[40px]">
             <div className="flex justify-between items-center relative w-[1280px] bg-white border-2 rounded-md shadow-[4px_4px_1px_black] px-[80px] py-[102px] mb-[150px]">
                 <div>
                     <img

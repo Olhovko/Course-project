@@ -19,12 +19,16 @@ export const HistorySection = () => {
                     teaching methods and a supportive learning environment
                 </span>
             </div>
-            <div className="p-[100px] bg-white border-2 rounded-md shadow-[4px_4px_1px_black]">
+            <div className="p-[100px] bg-white border-2 rounded-md shadow-[4px_4px_1px_black] relative">
+                <img
+                    src="./src/assets/image/svg/subcontainer.svg"
+                    alt="Inline component"
+                    className="absolute top-38 left-15 z-20"
+                />
                 {HystoryItemData.map((component) => (
                     <div key={component.id}>
                         <StepsOfHistoryComponent
                             id={component.id}
-                            container={component.container}
                             image={component.image}
                             date={component.date}
                             title={component.title}

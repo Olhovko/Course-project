@@ -62,7 +62,7 @@ export const Header = () => {
                             className={`block h-full content-center px-6 text-nowrap cursor-pointer ${
                                 location.pathname === "/" ||
                                 location.pathname === ""
-                                    ? "bg-[#ff8d4c] text-white"
+                                    ? "bg-[#ff8d4c] text-white hover:bg-[#FFEFE5]"
                                     : "hover:bg-[rgb(255,239,229)]"
                             }`}
                         >
@@ -74,7 +74,7 @@ export const Header = () => {
                             to="/aboutUs"
                             className={`block h-full content-center px-6 text-nowrap cursor-pointer ${
                                 location.pathname === "/aboutUs"
-                                    ? "bg-[#ff8d4c] text-white"
+                                    ? "bg-[#ff8d4c] text-white hover:bg-[#FFEFE5]"
                                     : "hover:bg-[rgb(255,239,229)]"
                             }`}
                         >
@@ -86,7 +86,7 @@ export const Header = () => {
                             to="/academics"
                             className={`block h-full content-center px-6 text-nowrap cursor-pointer ${
                                 location.pathname === "/academics"
-                                    ? "bg-[#ff8d4c] text-white"
+                                    ? "bg-[#ff8d4c] text-white hover:bg-[#FFEFE5]"
                                     : "hover:bg-[rgb(255,239,229)]"
                             }`}
                         >
@@ -98,7 +98,7 @@ export const Header = () => {
                             to="/admissions"
                             className={`block h-full content-center px-6 text-nowrap cursor-pointer ${
                                 location.pathname === "/admissions"
-                                    ? "bg-[#ff8d4c] text-white"
+                                    ? "bg-[#ff8d4c] text-white hover:bg-[#FFEFE5]"
                                     : "hover:bg-[rgb(255,239,229)]"
                             }`}
                         >
@@ -110,7 +110,7 @@ export const Header = () => {
                             to="/studentLife"
                             className={`block h-full content-center px-6 text-nowrap cursor-pointer ${
                                 location.pathname === "/studentLife"
-                                    ? "bg-[#ff8d4c] text-white"
+                                    ? "bg-[#ff8d4c] text-white hover:bg-[#FFEFE5]"
                                     : "hover:bg-[rgb(255,239,229)]"
                             }`}
                         >
@@ -122,7 +122,7 @@ export const Header = () => {
                             to="/contact"
                             className={`block h-full content-center px-6 text-nowrap cursor-pointer ${
                                 location.pathname === "/contact"
-                                    ? "bg-[#ff8d4c] text-white"
+                                    ? "bg-[#ff8d4c] text-white hover:bg-[#FFEFE5]"
                                     : "hover:bg-[rgb(255,239,229)]"
                             }`}
                         >

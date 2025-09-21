@@ -5,7 +5,7 @@ import { IoTime } from "react-icons/io5";
 
 export const ContactUsSection = () => {
     return (
-        <div className="flex justify-center items-center mt-[40px]">
+        <div id="contact-us-section" className="flex justify-center items-center mt-[40px]">
             <div className="flex justify-between items-center relative w-[1280px] bg-white border-2 rounded-md shadow-[4px_4px_1px_black] px-[80px] py-[100px] mb-[80px]">
                 <div>
                     <img

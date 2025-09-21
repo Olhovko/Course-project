@@ -1,7 +1,6 @@
 import type { HystoryItemType } from "../../../types/hystoryItemTypes";
 
 export const StepsOfHistoryComponent = ({
-    container,
     title,
     image,
     text,
@@ -9,11 +8,6 @@ export const StepsOfHistoryComponent = ({
 }: HystoryItemType) => {
     return (
         <div className="flex justify-center items-center w-[1080px] mb-[80px] relative">
-            <img
-                src={container}
-                alt={title}
-                className="w-[84px] h-[20px] object-contain absolute top-[50] -left-[30px]"
-            />
             <div className="flex justify-center items-center mr-[40px] border-2 p-[23px] shadow-[4px_4px_1px_black] rounded-md w-[260px]">
                 <img
                     src={image}

@@ -1,0 +1,20 @@
+<svg width="88" height="622" viewBox="0 0 88 622" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="12" height="576" transform="translate(5.70801 23)" fill="#FFBE99"/>
+<line x1="12.708" y1="23" x2="12.708" y2="599" stroke="black" stroke-width="2"/>
+<circle cx="12" cy="12.5" r="11" fill="white" stroke="#262626" stroke-width="2"/>
+<rect width="44" height="12" transform="translate(22 6.5)" fill="#FFBE99"/>
+<line x1="22" y1="11.5" x2="60" y2="11.5" stroke="black" stroke-width="2"/>
+<circle cx="76" cy="12.5" r="11" fill="white" stroke="#262626" stroke-width="2"/>
+<circle cx="12" cy="211.5" r="11" fill="white" stroke="#262626" stroke-width="2"/>
+<rect width="44" height="12" transform="translate(22 205.5)" fill="#FFBE99"/>
+<line x1="22" y1="210.5" x2="60" y2="210.5" stroke="black" stroke-width="2"/>
+<circle cx="76" cy="211.5" r="11" fill="white" stroke="#262626" stroke-width="2"/>
+<circle cx="12" cy="410.5" r="11" fill="white" stroke="#262626" stroke-width="2"/>
+<rect width="44" height="12" transform="translate(22 404.5)" fill="#FFBE99"/>
+<line x1="22" y1="409.5" x2="60" y2="409.5" stroke="black" stroke-width="2"/>
+<circle cx="76" cy="410.5" r="11" fill="white" stroke="#262626" stroke-width="2"/>
+<circle cx="12" cy="609.5" r="11" fill="white" stroke="#262626" stroke-width="2"/>
+<rect width="44" height="12" transform="translate(22 603.5)" fill="#FFBE99"/>
+<line x1="22" y1="608.5" x2="60" y2="608.5" stroke="black" stroke-width="2"/>
+<circle cx="76" cy="609.5" r="11" fill="white" stroke="#262626" stroke-width="2"/>
+</svg>

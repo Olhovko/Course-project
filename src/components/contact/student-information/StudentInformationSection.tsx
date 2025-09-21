@@ -2,7 +2,7 @@ import { EducationForm } from "./EducationForm";
 
 export const StudentInformationSection = () => {
     return (
-        <div className="flex flex-col justify-center items-center mb-[150px]">
+        <div id="student-information-section" className="flex flex-col justify-center items-center mb-[150px]">
             <div className="flex flex-col justify-center items-center mb-[100px]">
                 <p className="text-[16px] font-medium px-[14px] py-[8px] border-2 rounded-md mb-[14px] bg-white">
                     Contact Form

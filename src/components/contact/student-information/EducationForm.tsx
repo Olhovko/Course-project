@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useForm, type SubmitHandler } from "react-hook-form";
 import { sendMail } from "../../../api/email";
+import { FaFacebook, FaLinkedin, FaTwitter } from "react-icons/fa";
 
 interface FormData {
     name: string;
@@ -84,7 +85,27 @@ export const EducationForm = () => {
                     </button>
                 </div>
             ) : (
-                <div className="w-[1280px] border-2 px-[80px] py-[100px] bg-white rounded-md shadow-[5px_5px_1px_black]">
+                <div className="w-[1280px] border-2 px-[80px] py-[100px] bg-white rounded-md shadow-[5px_5px_1px_black] relative">
+                    <div className="absolute flex gap-4 -top-8 left-110">
+                        <a
+                            href="https://www.facebook.com"
+                            className="border-2 py-[16px] px-[50px] rounded-md bg-[#FFDECC]"
+                        >
+                            <FaFacebook className="w-[26px] h-[26px]" />
+                        </a>
+                        <a
+                            href="https://x.com/"
+                            className="border-2 py-[16px] px-[50px] rounded-md bg-[#FFDECC]"
+                        >
+                            <FaTwitter className="w-[26px] h-[26px]" />
+                        </a>
+                        <a
+                            href="https://ru.linkedin.com/"
+                            className="border-2 py-[16px] px-[50px] rounded-md bg-[#FFDECC]"
+                        >
+                            <FaLinkedin className="w-[26px] h-[26px]" />
+                        </a>
+                    </div>
                     <form
                         onSubmit={handleSubmit(onSubmit)}
                         className="space-y-6"
@@ -309,7 +330,7 @@ export const EducationForm = () => {
                         <button
                             type="submit"
                             disabled={isSubmitting}
-                            className="w-full bg-[#FFAE80] py-[24px] border rounded-lg hover:bg-[#FF8D4D] focus:outline-none focus:ring-2 focus:ring-[#FF8D4D] focus:ring-offset-2 transition duration-200 font-medium text-[20px] disabled:opacity-50 disabled:cursor-not-allowed"
+                            className="w-full bg-[#FFAE80] py-[24px] border rounded-lg hover:bg-[#FF8D4D] focus:outline-none focus:ring-2 cursor-pointer focus:ring-[#FF8D4D] focus:ring-offset-2 transition duration-200 font-medium text-[20px] disabled:opacity-50 disabled:cursor-not-allowed"
                         >
                             {isSubmitting ? "Submitting..." : "Submit"}
                         </button>

@@ -3,7 +3,6 @@ import type { HystoryItemType } from "../../../types/hystoryItemTypes";
 export const HystoryItemData: HystoryItemType[] = [
     {
         id: 1,
-        container: "./src/assets/image/icons/icon20.png",
         image: "./src/assets/image/icons/icon19.png",
         date: 2023,
         title: "Resilience and Future Horizons",
@@ -11,7 +10,6 @@ export const HystoryItemData: HystoryItemType[] = [
     },
     {
         id: 2,
-        container: "./src/assets/image/icons/icon20.png",
         image: "./src/assets/image/icons/icon19.png",
         date: 2017,
         title: "Innovation and Technology",
@@ -19,7 +17,6 @@ export const HystoryItemData: HystoryItemType[] = [
     },
     {
         id: 3,
-        container: "./src/assets/image/icons/icon20.png",
         image: "./src/assets/image/icons/icon19.png",
         date: 2012,
         title: "Expansion and Recognition",
@@ -27,7 +24,6 @@ export const HystoryItemData: HystoryItemType[] = [
     },
     {
         id: 4,
-        container: "./src/assets/image/icons/icon20.png",
         image: "./src/assets/image/icons/icon19.png",
         date: 2005,
         title: "Inception and Growth",

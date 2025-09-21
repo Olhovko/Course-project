@@ -21,17 +21,15 @@ export const FooterNavigation = () => {
                 <h6 className="mb-[20px] text-[16px] font-semibold">
                     Academics
                 </h6>
-                <a href="/academics#special-features-section">
-                    Special Features
-                </a>
+                <a href="/academics#special-features">Special Features</a>
                 <a href="/academics#galery-section">Gallery</a>
             </li>
             <li className="flex flex-col gap-[14px]">
                 <h6 className="mb-[20px] text-[16px] font-semibold">
                     Contact Us
                 </h6>
-                <a href="#">Information</a>
-                <a href="#">Map & Direction</a>
+                <a href="/contact#student-information-section">Information</a>
+                <a href="/contact#contact-us-section">Map & Direction</a>
             </li>
         </ul>
     );
