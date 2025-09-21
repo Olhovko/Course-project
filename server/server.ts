@@ -1,5 +1,5 @@
-import express, { Request, Response, NextFunction } from 'express';
-import nodemailer, { Transporter } from 'nodemailer';
+import express, { type Request, type Response, type NextFunction } from 'express';
+import nodemailer, { type Transporter } from 'nodemailer';
 import bodyParser from 'body-parser';
 import dotenv from 'dotenv';
 import cors from 'cors';
@@ -91,12 +91,10 @@ app.post('/send-email', (req: Request<{}, {}, EmailData>, res: Response) => {
     });
 });
 
-app.use((err: Error, req: Request, res: Response, next: NextFunction) => {
+app.use((err: Error, _req: Request, res: Response, _next: NextFunction) => {
     console.error('Server error:', err);
     res.status(500).json({ error: 'Internal server error', details: err.message });
 });
-
-app.get("/", (req, res) => { res.status(200).json("Hello world") })
 
 app.listen(PORT, () => {
     console.log(`Server is running on port ${PORT}`);
